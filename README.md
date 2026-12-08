@@ -14,7 +14,8 @@ In step 5, set `LAG = 0`, `1` and `2` and run the notebook once for each.
 - `ILINet.csv` from CDC FluView (downloaded manually)
 - `OxCGRT_nat_latest.csv` from the Oxford COVID-19 Government Response Tracker
 - The Wayback panel (step 1) and the rating cache of step 3, so the extraction can be reproduced without repeating the API calls
-
+- Human ratings
+ 
 ## Requirements
 Python 3.13 and the packages in Appendix A.5 of the thesis
 
