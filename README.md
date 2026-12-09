@@ -8,7 +8,8 @@ Code for the thesis of Jennifer Park (TUM, supervised by Prof. Ziyue Li): probab
 4. 04_Weather_prep
 5. 05_Main_run
 
-In step 5, set `LAG = 0`, `1` and `2` and run the notebook once for each.
+In step 5, set `LAG = 0`, `1` and `2` and run the notebook once for each. 
+The Main run is responsible for the majority of results, a version of the merged dataset was provided, as own extractions (steps 1-4) may differ.
 
 ## Inputs not included
 - `ILINet.csv` from CDC FluView (downloaded manually)
@@ -22,4 +23,6 @@ Python 3.13 and the packages in Appendix A.5 of the thesis
 ## Notes
 - Results depend on the saved LLM ratings. Rerunning the extraction can give different ratings.
 - The 30 explanation ratings and the 60 human validation labels were made by hand.
-- Paths at the top of each notebook (`BASE`) have to be adjusted.
+- Paths for the required files at the top of each notebook (`BASE`), Google Drive etc. have to be adjusted.
+- Secrets like OpenAI API Key need to be filled in.
+- Model weights are not provided, so results may differ slightly.
